@@ -1,0 +1,7 @@
+flask
+groq
+python-dotenv
+faiss-cpu
+sentence-transformers
+numpy
+requests
